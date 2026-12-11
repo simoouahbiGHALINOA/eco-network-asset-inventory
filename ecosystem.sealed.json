@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-network-asset-inventory",
+  "iv": "IMy9Ll6B_RPkaBb8",
+  "authTag": "x8NF3l9xqV6Vy9jjBva7PQ",
+  "ciphertext": "bm_BzvR-hStbJyDOnVebLtIKMrrbtURiWdfJX9U7DnKmEfpY-Cw6NQLGaIYF8wtjYOCXThAomPjfeGzhp7bpa980qbF-uCBkM0DBLSfll-VMDe8Px5nEHrD4Vcj9cQomHSDs_uxjmjeIAHbMy8TFl_6SnPPRzQGLBTE3TjUhaP_iwseDwC6raquCUzuCnmzcnigT6bQFOLdU4KwlH8S-bHiSUBhf3MTqBVCqem4YdWW_0D2EAzSZqCQ50DqU16XfDXc1Kkzfc-DL30Hx9td4eH2c8T-j6Qn1laWEdGfFAuFhVoaacDzkiceJjyFcxYkSrEZUUhwXWussJmKy4MuYSe-xGjbTO5-eMaRfy9seOGx5SJ6JWBUx346FDWryMkkUsC32gaNxraT2rYzkw6lo5RNvr1j-KkHwwKAOuvOBLkvfLtAdEZZRFaFjEZcyqmjpSWFYxexWpblm5tfZ8evPNBpMlflQNt12XY9dqjzObdGgyx0US07hcmS82IqjFzGdgZCyU0obXKl0Ue3bpUCzI_qJqL1jRhxWUbumMOo_JV8om3CgSH-B5Bu-qqCgwV0xzrePVc7bpXId5canZ7TJkEm7YWxd7UtCPZ3IiZnqfr29ZL9my2H6cAM2T_RE8sESpfI8zfX-qGjd7PChlGi1C8Gi7WDjSSZxLkrBxQTiSmom_z9ioN9CqJffLVxmt3U4zB2Cy9e5NPIaMS3qplb6W2rhZtHA_x5w_acoawVnerHbyEBmkqbtIVHcFuNVtZEaTG2R4I8yIA",
+  "encryptedAt": "2026-12-11T10:16:11.342Z"
+}
