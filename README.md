@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-network-asset-inventory) | [README](https://github.com/simoouahbiGHALINOA/eco-network-asset-inventory#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-network-asset-inventory/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Network Asset Inventory** - Network Asset Inventory is an ECO-SYS project concept for Defensive cybersecurity, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-network-asset-inventory/](https://simoouahbighalinoa.github.io/eco-network-asset-inventory/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
